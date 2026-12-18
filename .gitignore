@@ -1,0 +1,35 @@
+# Neuroimaging and clinical tabular data
+*.nii
+*.nii.gz
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.npz
+*.npy
+*.mat
+*.mgz
+
+# Data, reference atlases, model weights, and outputs
+data/
+external_data/
+ref_data/
+outputs/
+models/
+Submission_*/
+cache/
+
+# Python virtual environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
